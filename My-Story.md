@@ -1,4 +1,4 @@
-## Introduction to my Journey
+## Introduction
 
 One of my biggest decision when I was 29 years old was deciding that I no longer wanted to be an academic instructor, and instead wanted to do something that I felt was more tangible and purposeful. I decided in late 2015 I wanted to try becoming a programmer. What exactly that meant, I still hadn't clearly figured out. But, what I knew was that it required just as much dedication and consistent study.
 
